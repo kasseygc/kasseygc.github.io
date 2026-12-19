@@ -4,7 +4,7 @@ layout: home
 tint: "#e8eef2"
 lang: fr-CA
 title: "À propos"
-tagline: "TAL, évaluation et mesure"
+tagline: "IA/TAL, évaluation et mesure"
 
 # Hero: one sentence in your own voice (HTML links allowed); role = meta description
 intro: "Bonjour, je suis Kassey. Je conçois et j’évalue des systèmes d’IA, des <a href=\"/tech/\">modèles de langage</a> aux produits réels, et je transforme mes constats en décisions, avec une attention particulière à une IA sûre, équitable et responsable."
