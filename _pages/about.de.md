@@ -4,11 +4,11 @@ layout: home
 tint: "#e8eef2"
 lang: de
 title: "Über mich"
-tagline: "NLP, Evaluation und Messung"
+tagline: "KI/NLP, Evaluation und Messung"
 
 # Hero: one sentence in your own voice (HTML links allowed); role = meta description
-intro: "Hallo, ich bin Kassey. Ich gestalte und messe die Leistung von <a href=\"/tech/\">Sprachmodelle</a> und reale Systeme, und leite daraus Entscheidungen ab, mit Fokus auf sichere, faire und verantwortungsvolle KI."
-role: "Kassey Guertin-Chang gestaltet und misst die Leistung von Sprachmodellen und realen Systemen und leitet daraus Entscheidungen ab, mit Fokus auf sichere, faire und verantwortungsvolle KI."
+intro: "Hallo, ich bin Kassey. Ich konzipiere und evaluiere KI-Systeme, von <a href=\"/tech/\">Sprachmodellen</a> bis zu realen Produkten, und leite daraus Entscheidungen ab, mit Fokus auf sichere, faire und verantwortungsvolle KI."
+role: "Kassey Guertin-Chang konzipiert und evaluiert KI-Systeme, von Sprachmodellen bis zu realen Produkten, und leitet daraus Entscheidungen ab, mit Fokus auf sichere, faire und verantwortungsvolle KI."
 lead: "Ich verbinde menschliche Sprache mit maschinellem Lernen. Meine Arbeit umfasst den gesamten Lebenszyklus eines KI- bzw. NLP-Systems, vom Validieren unsauberer mehrsprachiger Daten und dem Entwurf von Dialogen bis zur Messung der Leistung von Modellen und den darauf aufbauenden Produkten."
 focus:
   - "Modellevaluation, Red-Teaming und Robustheit"
