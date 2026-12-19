@@ -10,19 +10,19 @@ redirect_from:
   - /about.html
 
 # Hero: one sentence in your own voice (HTML links allowed); role = meta description
-intro: "Hi, I’m Kassey. I measure how <a href=\"/tech/\">language models</a> and real-world systems perform, and turn what I find into decisions, with a focus on AI that is safe, fair and accountable."
-role: "Kassey Guertin-Chang measures how language models and real-world systems perform, and turns those findings into decisions, with a focus on AI that is safe, fair and accountable."
+intro: "Hi, I’m Kassey. I design and measure how <a href=\"/tech/\">language models</a> and real-world systems perform, and turn what I find into decisions, with a focus on AI that is safe, fair and accountable."
+role: "Kassey Guertin-Chang designs and measures how language models and real-world systems perform, and turns those findings into decisions, with a focus on AI that is safe, fair and accountable."
 
 # About: two sentences
-lead: "I spend my time bridging the gap between human language and machine learning. My work spans the whole lifecycle of an NLP system, from validating messy multilingual data to measuring the performance of models and the products built on them."
+lead: "I spend my time bridging the gap between human language and machine learning. My work spans the whole lifecycle of an AI/NLP system, from validating messy multilingual data and designing dialogue to measuring the performance of models and the products built on them."
 focus:
   - "Model evaluation, red-teaming & robustness"
   - "Metrics, baselines & data-driven decisions"
   - "AI governance, safety & responsible-AI practices"
-  - "Data quality, provenance & pipelines for ML"
+  - "Conversation design & prompt engineering"
   - "Computational linguistics & multilingual NLP"
 facts:
-  now: "Amazon"
+  now: "AWS"
   before: "Apple, UCSF, Columbia"
   education:
     - "MS Computer Science, UT Austin"
