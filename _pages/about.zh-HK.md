@@ -4,7 +4,7 @@ layout: home
 tint: "#e8eef2"
 lang: zh-HK
 title: "關於我"
-tagline: "自然語言處理、評估與量度"
+tagline: "人工智能/自然語言處理、評估與量度"
 
 # Hero: one sentence in your own voice (HTML links allowed); role = meta description
 intro: "大家好，我是 Kassey。我負責設計及評估人工智能系統，由<a href=\"/tech/\">語言模型</a>以至實際產品，並將分析結果轉化為決策，尤其關注安全、公平及可問責的人工智能。"
