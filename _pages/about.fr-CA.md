@@ -7,8 +7,8 @@ title: "À propos"
 tagline: "TAL, évaluation et mesure"
 
 # Hero: one sentence in your own voice (HTML links allowed); role = meta description
-intro: "Bonjour, je suis Kassey. Je conçois et mesure la performance des <a href=\"/tech/\">modèles de langage</a> et des systèmes réels, et je transforme mes constats en décisions, avec une attention particulière à une IA sûre, équitable et responsable."
-role: "Kassey Guertin-Chang conçoit et mesure la performance des modèles de langage et des systèmes réels, et transforme ses constats en décisions, avec une attention particulière à une IA sûre, équitable et responsable."
+intro: "Bonjour, je suis Kassey. Je conçois et j’évalue des systèmes d’IA, des <a href=\"/tech/\">modèles de langage</a> aux produits réels, et je transforme mes constats en décisions, avec une attention particulière à une IA sûre, équitable et responsable."
+role: "Kassey Guertin-Chang conçoit et évalue des systèmes d’IA, des modèles de langage aux produits réels, et transforme ses constats en décisions, avec une attention particulière à une IA sûre, équitable et responsable."
 
 # About: two sentences
 lead: "Je passe mon temps à relier la langue humaine et l’apprentissage automatique. Mon travail couvre tout le cycle de vie d’un système d’IA ou de TAL, de la validation de données multilingues désordonnées et de la conception de dialogue à la mesure de la performance des modèles et des produits qui en dépendent."
