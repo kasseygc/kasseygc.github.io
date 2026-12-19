@@ -4,14 +4,14 @@ layout: home
 tint: "#e8eef2"
 lang: en
 title: "About me"
-tagline: "NLP, evaluation & measurement"
+tagline: "AI/NLP, evaluation & measurement"
 redirect_from:
   - /about/
   - /about.html
 
 # Hero: one sentence in your own voice (HTML links allowed); role = meta description
-intro: "Hi, I’m Kassey. I design and measure how <a href=\"/tech/\">language models</a> and real-world systems perform, and turn what I find into decisions, with a focus on AI that is safe, fair and accountable."
-role: "Kassey Guertin-Chang designs and measures how language models and real-world systems perform, and turns those findings into decisions, with a focus on AI that is safe, fair and accountable."
+intro: "Hi, I’m Kassey. I design and evaluate AI systems, from <a href=\"/tech/\">language models</a> to real-world products, and turn what I find into decisions, with a focus on AI that is safe, fair and accountable."
+role: "Kassey Guertin-Chang designs and evaluates AI systems, from language models to real-world products, and turns those findings into decisions, with a focus on AI that is safe, fair and accountable."
 
 # About: two sentences
 lead: "I spend my time bridging the gap between human language and machine learning. My work spans the whole lifecycle of an AI/NLP system, from validating messy multilingual data and designing dialogue to measuring the performance of models and the products built on them."
