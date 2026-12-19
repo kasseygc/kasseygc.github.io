@@ -7,19 +7,19 @@ title: "À propos"
 tagline: "TAL, évaluation et mesure"
 
 # Hero: one sentence in your own voice (HTML links allowed); role = meta description
-intro: "Bonjour, je suis Kassey. Je mesure la performance des <a href=\"/tech/\">modèles de langue</a> et des systèmes réels, et je transforme mes constats en décisions, avec une attention particulière à une IA sûre, équitable et responsable."
-role: "Kassey Guertin-Chang mesure la performance des modèles de langue et des systèmes réels, et transforme ses constats en décisions, avec une attention particulière à une IA sûre, équitable et responsable."
+intro: "Bonjour, je suis Kassey. Je conçois et mesure la performance des <a href=\"/tech/\">modèles de langage</a> et des systèmes réels, et je transforme mes constats en décisions, avec une attention particulière à une IA sûre, équitable et responsable."
+role: "Kassey Guertin-Chang conçoit et mesure la performance des modèles de langage et des systèmes réels, et transforme ses constats en décisions, avec une attention particulière à une IA sûre, équitable et responsable."
 
 # About: two sentences
-lead: "Je passe mon temps à relier la langue humaine et l’apprentissage automatique. Mon travail couvre tout le cycle de vie d’un système de TAL, de la validation de données multilingues désordonnées à la mesure de la performance des modèles et des produits qui en dépendent."
+lead: "Je passe mon temps à relier la langue humaine et l’apprentissage automatique. Mon travail couvre tout le cycle de vie d’un système d’IA ou de TAL, de la validation de données multilingues désordonnées et de la conception de dialogue à la mesure de la performance des modèles et des produits qui en dépendent."
 focus:
   - "Évaluation de modèles, red-teaming et robustesse"
   - "Mesures, points de référence et décisions fondées sur les données"
   - "Gouvernance de l'IA, sûreté et pratiques d'IA responsable"
-  - "Qualité, provenance et pipelines de données pour le ML"
+  - "Conception conversationnelle et ingénierie des requêtes"
   - "Linguistique informatique et TAL multilingue"
 facts:
-  now: "Amazon"
+  now: "AWS"
   before: "Apple, UCSF, Columbia"
   education:
     - "M. Sc. en informatique, UT Austin"
