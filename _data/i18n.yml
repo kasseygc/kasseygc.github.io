@@ -2,8 +2,8 @@
 
 en:
   say_name: "Pronounced like “Cassie”"
-  tagline: "NLP, evaluation & measurement"
-  language_list: "English, French, Cantonese, Mandarin, German"
+  tagline: "AI/NLP, evaluation & measurement"
+  language_list: "English, French, German, Cantonese, Mandarin"
   skip: "Skip to content"
   menu: "Menu"
   close: "Close"
@@ -42,8 +42,8 @@ en:
 
 fr-CA:
   say_name: "Se prononce comme « Cassie »"
-  tagline: "TAL, évaluation et mesure"
-  language_list: "anglais, français, cantonais, mandarin, allemand"
+  tagline: "IA/TAL, évaluation et mesure"
+  language_list: "anglais, français, allemand, cantonais, mandarin"
   skip: "Aller au contenu"
   menu: "Menu"
   close: "Fermer"
@@ -82,8 +82,8 @@ fr-CA:
 
 de:
   say_name: "Ausgesprochen wie „Cassie“"
-  tagline: "NLP, Evaluation und Messung"
-  language_list: "Englisch, Französisch, Kantonesisch, Mandarin, Deutsch"
+  tagline: "KI/NLP, Evaluation und Messung"
+  language_list: "Englisch, Französisch, Deutsch, Kantonesisch, Mandarin"
   skip: "Zum Inhalt springen"
   menu: "Menü"
   close: "Schließen"
@@ -122,8 +122,8 @@ de:
 
 zh-HK:
   say_name: "讀音近似 Cassie"
-  tagline: "自然語言處理、評估與量度"
-  language_list: "英文、法文、粵語、國語、德文"
+  tagline: "人工智能/自然語言處理、評估與量度"
+  language_list: "英文、法文、德文、粵語、國語"
   skip: "跳至內容"
   menu: "選單"
   close: "關閉"
