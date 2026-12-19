@@ -7,19 +7,17 @@ title: "Über mich"
 tagline: "NLP, Evaluation und Messung"
 
 # Hero: one sentence in your own voice (HTML links allowed); role = meta description
-intro: "Hallo, ich bin Kassey. Ich messe, wie gut <a href=\"/tech/\">Sprachmodelle</a> und reale Systeme funktionieren, und leite daraus Entscheidungen ab, mit Fokus auf sichere, faire und verantwortungsvolle KI."
-role: "Kassey Guertin-Chang misst, wie gut Sprachmodelle und reale Systeme funktionieren, und leitet daraus Entscheidungen ab, mit Fokus auf sichere, faire und verantwortungsvolle KI."
-
-# About: two sentences
-lead: "Ich verbinde menschliche Sprache mit maschinellem Lernen. Meine Arbeit umfasst den gesamten Lebenszyklus eines NLP-Systems, vom Validieren unsauberer mehrsprachiger Daten bis zur Messung der Leistung von Modellen und den darauf aufbauenden Produkten."
+intro: "Hallo, ich bin Kassey. Ich gestalte und messe die Leistung von <a href=\"/tech/\">Sprachmodelle</a> und reale Systeme, und leite daraus Entscheidungen ab, mit Fokus auf sichere, faire und verantwortungsvolle KI."
+role: "Kassey Guertin-Chang gestaltet und misst die Leistung von Sprachmodellen und realen Systemen und leitet daraus Entscheidungen ab, mit Fokus auf sichere, faire und verantwortungsvolle KI."
+lead: "Ich verbinde menschliche Sprache mit maschinellem Lernen. Meine Arbeit umfasst den gesamten Lebenszyklus eines KI- bzw. NLP-Systems, vom Validieren unsauberer mehrsprachiger Daten und dem Entwurf von Dialogen bis zur Messung der Leistung von Modellen und den darauf aufbauenden Produkten."
 focus:
   - "Modellevaluation, Red-Teaming und Robustheit"
   - "Metriken, Baselines und datengestützte Entscheidungen"
   - "KI-Governance, Sicherheit und verantwortungsvolle KI-Praktiken"
-  - "Datenqualität, -herkunft und -pipelines für ML"
+  - "Dialogdesign und Prompt Engineering"
   - "Computerlinguistik und mehrsprachiges NLP"
 facts:
-  now: "Amazon"
+  now: "AWS"
   before: "Apple, UCSF, Columbia"
   education:
     - "M.Sc. Informatik, UT Austin"
