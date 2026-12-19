@@ -7,19 +7,19 @@ title: "關於我"
 tagline: "自然語言處理、評估與量度"
 
 # Hero: one sentence in your own voice (HTML links allowed); role = meta description
-intro: "大家好，我是 Kassey。我負責衡量<a href=\"/tech/\">語言模型</a>及現實系統的表現，並將分析結果轉化為決策，尤其關注安全、公平及可問責的人工智能。"
-role: "Kassey Guertin-Chang 負責衡量語言模型及現實系統的表現，並將分析結果轉化為決策，尤其關注安全、公平及可問責的人工智能。"
+intro: "大家好，我是 Kassey。我負責設計及評估人工智能系統，由<a href=\"/tech/\">語言模型</a>以至實際產品，並將分析結果轉化為決策，尤其關注安全、公平及可問責的人工智能。"
+role: "Kassey Guertin-Chang 負責設計及評估人工智能系統，由語言模型以至實際產品，並將分析結果轉化為決策，尤其關注安全、公平及可問責的人工智能。"
 
 # About: two sentences
-lead: "我致力連繫人類語言與機器學習。我的工作貫穿 NLP 系統的整個生命週期：由驗證雜亂的多語言數據，到衡量模型及相關產品的表現。"
+lead: "我致力連繫人類語言與機器學習。我的工作貫穿 AI/NLP 系統的整個生命週期：由驗證雜亂的多語言數據，到衡量模型及相關產品的表現。"
 focus:
   - "模型評估、紅隊測試及穩健性"
   - "指標、基準及數據驅動決策"
   - "AI 治理、安全與負責任 AI 實踐"
-  - "機器學習的數據質素、來源追溯及 pipeline"
+  - "對話設計及提示工程"
   - "計算語言學及多語言 NLP"
 facts:
-  now: "Amazon"
+  now: "AWS"
   before: "Apple、UCSF、Columbia"
   education:
     - "電腦科學碩士，UT Austin"
